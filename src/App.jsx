@@ -39,7 +39,11 @@ const PRODUITS = [
     description: "Assistant académique intelligent : transforme un chapitre de cours en explication claire, quiz interactifs et planning de révision personnalisé. Né au hackathon HackByIFRI.",
     lien: "https://smartlearn05.netlify.app",
   },
-  { nom: "Vigie", description: "Description à préciser par Tobie.", lien: null },
+  {
+    nom: "Vigie",
+    description: "Application confidentielle de suivi d'échéances et de rappels — ne jamais rater une deadline importante.",
+    lien: "https://vigie.pentalightcode.com",
+  },
   { nom: "Court-métrage IA", description: "Réalisé avec l'IA pour un club — détails à préciser par Tobie.", lien: null },
 ];
 
