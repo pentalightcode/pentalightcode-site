@@ -1,10 +1,7 @@
 import { COULEURS, carte, bouton, boutonSecondaire } from "./theme.js";
 import { IconePlateforme } from "./IconePlateforme.jsx";
 
-// Contact provisoire : même e-mail que le portfolio perso de Tobie, en
-// attendant qu'il confirme s'il veut une adresse dédiée
-// (ex. contact@pentalightcode.com) pour ce site séparé.
-const EMAIL_CONTACT = "geduldamadou@gmail.com";
+const EMAIL_CONTACT = "contact@pentalightcode.com";
 const LIEN_LINKEDIN = "https://www.linkedin.com/in/tobie-amadou-046a0a388/";
 
 const AUDIENCES = [
@@ -44,7 +41,11 @@ const PRODUITS = [
     description: "Application confidentielle de suivi d'échéances et de rappels — ne jamais rater une deadline importante.",
     lien: "https://vigie.pentalightcode.com",
   },
-  { nom: "Court-métrage IA", description: "Réalisé avec l'IA pour un club — détails à préciser par Tobie.", lien: null },
+  {
+    nom: "« Le prix d'un cœur divisé »",
+    description: "Court-métrage réalisé avec l'IA pour un club — une démonstration de ce que l'IA générative rend possible en création audiovisuelle.",
+    lien: "https://youtu.be/uVDIi6jbBWI",
+  },
 ];
 
 const PILIERS = [
