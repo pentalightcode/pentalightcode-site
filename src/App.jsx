@@ -29,9 +29,8 @@ const AUDIENCES = [
   },
 ];
 
-// Produits réels de PENTALIGHTCODE — descriptions à confirmer par Tobie
-// (marquées explicitement "à préciser" plutôt qu'inventées).
-const PRODUITS = [
+// Produits logiciels réels de PENTALIGHTCODE.
+const PRODUITS_LOGICIELS = [
   {
     nom: "SmartLearn",
     description: "Assistant académique intelligent : transforme un chapitre de cours en explication claire, quiz interactifs et planning de révision personnalisé. Né au hackathon HackByIFRI.",
@@ -42,6 +41,11 @@ const PRODUITS = [
     description: "Application confidentielle de suivi d'échéances et de rappels — ne jamais rater une deadline importante.",
     lien: "https://vigie.pentalightcode.com",
   },
+];
+
+// Réalisations créatives — autre nature que les produits logiciels
+// (démonstration de savoir-faire IA générative, pas un produit).
+const REALISATIONS_CREATIVES = [
   {
     nom: "« Le prix d'un cœur divisé »",
     description: "Court-métrage réalisé avec l'IA pour un club — une démonstration de ce que l'IA générative rend possible en création audiovisuelle.",
@@ -64,6 +68,32 @@ function Section({ id, children, style }) {
     <section id={id} style={{ padding: "80px 24px", scrollMarginTop: 70, ...style }}>
       <div style={{ maxWidth: 960, margin: "0 auto" }}>{children}</div>
     </section>
+  );
+}
+
+function Etiquette({ children }) {
+  return (
+    <p style={{ fontSize: "0.78em", fontWeight: 600, textTransform: "uppercase", letterSpacing: 1, color: COULEURS.texteTertiaire, marginBottom: 16 }}>
+      {children}
+    </p>
+  );
+}
+
+function GrilleProjets({ items }) {
+  return (
+    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
+      {items.map((p) => (
+        <div key={p.nom} style={carte}>
+          <h3 style={{ margin: "0 0 8px 0" }}>{p.nom}</h3>
+          <p style={{ color: COULEURS.texteSecondaire, fontSize: "0.9em", lineHeight: 1.5, margin: 0 }}>{p.description}</p>
+          {p.lien && (
+            <a href={p.lien} target="_blank" rel="noreferrer" style={{ color: COULEURS.accent, fontSize: "0.85em", display: "inline-block", marginTop: 10 }}>
+              En savoir plus →
+            </a>
+          )}
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -134,29 +164,18 @@ export default function App() {
 
       {/* Produits */}
       <Section id="produits">
-        <p style={{ fontSize: "0.78em", fontWeight: 600, textTransform: "uppercase", letterSpacing: 1, color: COULEURS.texteTertiaire, marginBottom: 16 }}>
-          Ce que nous construisons
-        </p>
-        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 16 }}>
-          {PRODUITS.map((p) => (
-            <div key={p.nom} style={carte}>
-              <h3 style={{ margin: "0 0 8px 0" }}>{p.nom}</h3>
-              <p style={{ color: COULEURS.texteSecondaire, fontSize: "0.9em", lineHeight: 1.5, margin: 0 }}>{p.description}</p>
-              {p.lien && (
-                <a href={p.lien} target="_blank" rel="noreferrer" style={{ color: COULEURS.accent, fontSize: "0.85em", display: "inline-block", marginTop: 10 }}>
-                  En savoir plus →
-                </a>
-              )}
-            </div>
-          ))}
+        <Etiquette>Nos produits</Etiquette>
+        <GrilleProjets items={PRODUITS_LOGICIELS} />
+
+        <div style={{ marginTop: 48 }}>
+          <Etiquette>Réalisations créatives</Etiquette>
+          <GrilleProjets items={REALISATIONS_CREATIVES} />
         </div>
       </Section>
 
       {/* Vision / piliers */}
       <Section id="vision">
-        <p style={{ fontSize: "0.78em", fontWeight: 600, textTransform: "uppercase", letterSpacing: 1, color: COULEURS.texteTertiaire, marginBottom: 16 }}>
-          Notre vision
-        </p>
+        <Etiquette>Notre vision</Etiquette>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16 }}>
           {PILIERS.map((p) => (
             <div key={p.nom} style={carte}>
