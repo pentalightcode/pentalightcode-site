@@ -1,5 +1,6 @@
 import { COULEURS, carte, bouton, boutonSecondaire } from "./theme.js";
 import { IconePlateforme } from "./IconePlateforme.jsx";
+import { LogoMarque } from "./LogoMarque.jsx";
 
 const EMAIL_CONTACT = "contact@pentalightcode.com";
 const LIEN_LINKEDIN = "https://www.linkedin.com/in/tobie-amadou-046a0a388/";
@@ -83,7 +84,10 @@ export default function App() {
           justifyContent: "space-between",
         }}
       >
-        <strong style={{ letterSpacing: "0.02em" }}>PENTALIGHTCODE</strong>
+        <strong style={{ display: "flex", alignItems: "center", gap: 10, letterSpacing: "0.02em" }}>
+          <LogoMarque taille={28} />
+          PENTALIGHTCODE
+        </strong>
         <nav style={{ display: "flex", gap: 16, fontSize: "0.85em" }}>
           <button type="button" onClick={() => scrollVers("vision")} style={{ background: "none", border: "none", color: COULEURS.texteSecondaire, cursor: "pointer" }}>Vision</button>
           <button type="button" onClick={() => scrollVers("produits")} style={{ background: "none", border: "none", color: COULEURS.texteSecondaire, cursor: "pointer" }}>Produits</button>
