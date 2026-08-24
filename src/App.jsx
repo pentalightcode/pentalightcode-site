@@ -34,7 +34,11 @@ const AUDIENCES = [
 // Produits réels de PENTALIGHTCODE — descriptions à confirmer par Tobie
 // (marquées explicitement "à préciser" plutôt qu'inventées).
 const PRODUITS = [
-  { nom: "SmartLearn", description: "Description à préciser par Tobie.", lien: null },
+  {
+    nom: "SmartLearn",
+    description: "Assistant académique intelligent : transforme un chapitre de cours en explication claire, quiz interactifs et planning de révision personnalisé. Né au hackathon HackByIFRI.",
+    lien: "https://smartlearn05.netlify.app",
+  },
   { nom: "Vigie", description: "Description à préciser par Tobie.", lien: null },
   { nom: "Court-métrage IA", description: "Réalisé avec l'IA pour un club — détails à préciser par Tobie.", lien: null },
 ];
