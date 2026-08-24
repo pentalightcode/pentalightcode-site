@@ -175,7 +175,14 @@ export default function App() {
 
       {/* Vision / piliers */}
       <Section id="vision">
-        <Etiquette>Notre vision</Etiquette>
+        <Etiquette>Pourquoi PENTALIGHTCODE</Etiquette>
+        <p style={{ color: COULEURS.texteSecondaire, fontSize: "1.05em", lineHeight: 1.7, maxWidth: 720, marginBottom: 48 }}>
+          Trop de solutions numériques utilisées en Afrique sont pensées ailleurs, pour d'autres réalités.
+          PENTALIGHTCODE part du terrain : l'intelligence artificielle, les systèmes embarqués et la data science
+          mis au service de problèmes concrets, avec la sécurité comme exigence de départ — pas une option ajoutée
+          après coup.
+        </p>
+        <Etiquette>Nos domaines</Etiquette>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16 }}>
           {PILIERS.map((p) => (
             <div key={p.nom} style={carte}>
