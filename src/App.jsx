@@ -23,7 +23,7 @@ const AUDIENCES = [
   {
     id: "partenaires",
     titre: "Vous êtes un partenaire technique",
-    texte: "Vous voulez collaborer sur l'IA, les systèmes embarqués ou la data science.",
+    texte: "Vous voulez collaborer sur la cybersécurité, l'IA, les systèmes embarqués ou la data science.",
     cta: "Nous contacter",
     cible: "contact",
   },
@@ -54,6 +54,7 @@ const REALISATIONS_CREATIVES = [
 ];
 
 const PILIERS = [
+  { nom: "Cybersécurité", description: "Anticiper les vulnérabilités avant qu'elles ne soient exploitées — une discipline à part entière, pas une case à cocher." },
   { nom: "Intelligence artificielle", description: "Au service des défis locaux, pas de la technologie pour elle-même." },
   { nom: "Systèmes embarqués", description: "Innovations matérielles robustes et optimisées." },
   { nom: "Data science", description: "Des données pour décider, pas seulement pour collecter." },
@@ -134,8 +135,8 @@ export default function App() {
           Des solutions numériques sécurisées, pensées pour l'Afrique
         </h1>
         <p style={{ fontSize: "1.15em", color: COULEURS.texteSecondaire, maxWidth: 640, margin: "0 auto 32px auto", lineHeight: 1.6 }}>
-          PENTALIGHTCODE fusionne intelligence artificielle, systèmes embarqués et data science pour répondre aux défis
-          locaux — des innovations matérielles et logicielles robustes, intégrées et optimisées.
+          PENTALIGHTCODE fusionne cybersécurité, intelligence artificielle, systèmes embarqués et data science pour
+          répondre aux défis locaux — des innovations matérielles et logicielles robustes, sécurisées et optimisées.
         </p>
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
           <button type="button" onClick={() => scrollVers("produits")} style={{ ...bouton, border: "none" }}>Voir nos produits</button>
