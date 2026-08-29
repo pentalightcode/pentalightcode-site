@@ -101,6 +101,15 @@ function GrilleProjets({ items }) {
 export default function App() {
   return (
     <div style={{ background: COULEURS.fond, color: COULEURS.texte, minHeight: "100vh", fontFamily: "system-ui, -apple-system, sans-serif" }}>
+      <style>{`
+        /* Sans ça, le logo+nom (~183px) et les 3 liens du menu (~202px)
+           ne tiennent pas côte à côte sous ~430px de large — ça fait
+           déborder TOUTE la page horizontalement (aucun @media n'existait
+           avant dans ce site, trouvé le 29/08 en testant sur téléphone). */
+        @media (max-width: 480px) {
+          .marque-texte { display: none; }
+        }
+      `}</style>
       <header
         style={{
           position: "sticky",
@@ -117,7 +126,7 @@ export default function App() {
       >
         <strong style={{ display: "flex", alignItems: "center", gap: 10, letterSpacing: "0.02em" }}>
           <LogoMarque taille={28} />
-          PENTALIGHTCODE
+          <span className="marque-texte">PENTALIGHTCODE</span>
         </strong>
         <nav style={{ display: "flex", gap: 16, fontSize: "0.85em" }}>
           <button type="button" onClick={() => scrollVers("vision")} style={{ background: "none", border: "none", color: COULEURS.texteSecondaire, cursor: "pointer" }}>Vision</button>
